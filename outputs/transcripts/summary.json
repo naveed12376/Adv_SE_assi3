@@ -1,0 +1,73 @@
+[
+  {
+    "q": 1,
+    "question": "Which prompts in the wcag dataset mention fintech, and do they have screenshots?",
+    "expected": [
+      "load_prompts"
+    ],
+    "tools_used": [
+      "load_prompts"
+    ],
+    "expected_tools_used": true,
+    "llm_steps": 2,
+    "seconds": 4.5
+  },
+  {
+    "q": 2,
+    "question": "Review the screenshot of default prompt 5 and summarise the top accessibility problems.",
+    "expected": [
+      "review_screenshot"
+    ],
+    "tools_used": [
+      "load_prompts",
+      "review_screenshot"
+    ],
+    "expected_tools_used": true,
+    "llm_steps": 3,
+    "seconds": 2.8
+  },
+  {
+    "q": 3,
+    "question": "For prompt 9, compare the reviews of the default, wcag and wcag_fault screenshots. Which scores best and which worst?",
+    "expected": [
+      "review_screenshot"
+    ],
+    "tools_used": [
+      "review_screenshot",
+      "review_screenshot",
+      "review_screenshot"
+    ],
+    "expected_tools_used": true,
+    "llm_steps": 2,
+    "seconds": 1.6
+  },
+  {
+    "q": 4,
+    "question": "Give me summary statistics for all three datasets. Did adding WCAG instructions improve the scores compared with default?",
+    "expected": [
+      "get_statistics"
+    ],
+    "tools_used": [
+      "get_statistics",
+      "plot_results"
+    ],
+    "expected_tools_used": true,
+    "llm_steps": 3,
+    "seconds": 3.5
+  },
+  {
+    "q": 5,
+    "question": "Plot the average overall score and the per-criterion scores for the three datasets and explain what the chart shows.",
+    "expected": [
+      "plot_results"
+    ],
+    "tools_used": [
+      "get_statistics",
+      "plot_results",
+      "plot_results"
+    ],
+    "expected_tools_used": true,
+    "llm_steps": 4,
+    "seconds": 5.3
+  }
+]

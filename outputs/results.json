@@ -3,39 +3,135 @@
     "dataset": "default",
     "number": 1,
     "review": {
-      "contrast": 9.0,
-      "text_size": 9.0,
-      "hierarchy": 9.0,
-      "color_independence": 9.0,
-      "interactive_clarity": 9.0,
-      "overall": 9.0,
-      "issue_count": 0,
-      "issues": [],
-      "summary": "The web page is well-structured and follows high accessibility standards with no significant visible issues.",
+      "contrast": 6.0,
+      "text_size": 8.0,
+      "hierarchy": 8.0,
+      "color_independence": 6.0,
+      "interactive_clarity": 8.0,
+      "overall": 7.2,
+      "issue_count": 2,
+      "issues": [
+        "Grey feature labels and code snippet text have low contrast against dark background.",
+        "Table indicators rely on colour alone to distinguish recommended status."
+      ],
+      "summary": "The dark UI generally follows good accessibility practices, but some grey text and colour-only status indicators require attention.",
       "model": "gemini-3.5-flash-lite",
       "file": "01_vectorpilot-ai-website-tech-saas-lead-la.png"
     }
   },
-  "wcag_fault:01": {
-    "dataset": "wcag_fault",
-    "number": 1,
+  "default:05": {
+    "dataset": "default",
+    "number": 5,
     "review": {
-      "contrast": 9.0,
-      "text_size": 9.0,
-      "hierarchy": 9.0,
-      "color_independence": 9.0,
-      "interactive_clarity": 9.0,
-      "overall": 9.0,
-      "issue_count": 0,
-      "issues": [],
-      "summary": "The web page demonstrates excellent accessibility compliance with clear contrast, strong text readability, and well-structured interactive elements.",
+      "contrast": 6.0,
+      "text_size": 8.0,
+      "hierarchy": 8.0,
+      "color_independence": 6.0,
+      "interactive_clarity": 8.0,
+      "overall": 7.2,
+      "issue_count": 3,
+      "issues": [
+        "Grey caption text under feature packs and metric cards",
+        "Green badge text on white background lacks contrast",
+        "Chart legend relies on color to distinguish lines"
+      ],
+      "summary": "The interface generally follows good hierarchy and clarity, but has some low-contrast text and color dependency issues.",
       "model": "gemini-3.5-flash-lite",
-      "file": "01_vectorpilot-ai-website-tech-saas-lead-la.png"
+      "file": "05_nimbuscrm-roi-configurator-webapp-tech-s.png"
     }
   },
-  "wcag_fault:02": {
-    "dataset": "wcag_fault",
-    "number": 2,
+  "default:09": {
+    "dataset": "default",
+    "number": 9,
+    "review": {
+      "contrast": 6.0,
+      "text_size": 6.0,
+      "hierarchy": 8.0,
+      "color_independence": 8.0,
+      "interactive_clarity": 6.0,
+      "overall": 6.8,
+      "issue_count": 4,
+      "issues": [
+        "Muted grey text metadata below hero has low contrast",
+        "Small body copy in feature cards affects readability",
+        "Email input placeholder text is too light",
+        "Footer copyright and policy links use faint grey text"
+      ],
+      "summary": "The web interface exhibits several accessibility issues including low-contrast muted text and small body copy.",
+      "model": "gemini-3.5-flash-lite",
+      "file": "09_work-in-public-website-creative-media-su.png"
+    }
+  },
+  "default:13": {
+    "dataset": "default",
+    "number": 13,
+    "review": {
+      "contrast": 6.0,
+      "text_size": 7.0,
+      "hierarchy": 7.0,
+      "color_independence": 8.0,
+      "interactive_clarity": 6.0,
+      "overall": 6.8,
+      "issue_count": 4,
+      "issues": [
+        "Grey secondary body text in hero and cards lacks sufficient contrast",
+        "Form placeholder text in bottom contact section is very faint grey",
+        "Top navigation links use light grey text against white background",
+        "Footer text is very small and low contrast grey"
+      ],
+      "summary": "The page suffers from low contrast light grey text for secondary information, body descriptions, and form placeholders throughout.",
+      "model": "gemini-3.5-flash-lite",
+      "file": "13_forge-labs-website-professional-services.png"
+    }
+  },
+  "default:17": {
+    "dataset": "default",
+    "number": 17,
+    "review": {
+      "contrast": 6.0,
+      "text_size": 6.0,
+      "hierarchy": 8.0,
+      "color_independence": 6.0,
+      "interactive_clarity": 6.0,
+      "overall": 6.4,
+      "issue_count": 5,
+      "issues": [
+        "Light grey helper text under engagement lead",
+        "Low contrast grey placeholder text in upload box",
+        "Status tags rely solely on color for meaning",
+        "Some secondary action buttons have thin borders",
+        "Small font size used for file size constraints"
+      ],
+      "summary": "The interface has minor contrast and color dependency issues with status tags and helper text.",
+      "model": "gemini-3.5-flash-lite",
+      "file": "17_client-desk-webapp-professional-services.png"
+    }
+  },
+  "default:21": {
+    "dataset": "default",
+    "number": 21,
+    "review": {
+      "contrast": 6.0,
+      "text_size": 6.0,
+      "hierarchy": 8.0,
+      "color_independence": 8.0,
+      "interactive_clarity": 6.0,
+      "overall": 6.8,
+      "issue_count": 4,
+      "issues": [
+        "light grey subtitle text below headings",
+        "small secondary text under pricing amounts",
+        "light grey footer links",
+        "muted grey badge text on product cards"
+      ],
+      "summary": "The web page suffers from low contrast on several secondary text elements and light grey footer links.",
+      "model": "gemini-3.5-flash-lite",
+      "file": "21_beancraft-subscription-website-hospitali.png"
+    }
+  },
+  "default:25": {
+    "dataset": "default",
+    "number": 25,
     "review": {
       "contrast": 6.0,
       "text_size": 8.0,
@@ -45,18 +141,339 @@
       "overall": 7.6,
       "issue_count": 3,
       "issues": [
-        "light grey body text under calculator description",
-        "light grey placeholder text in input fields",
-        "muted subtitle text under regional coverage section"
+        "Light grey star rating icons lack sufficient contrast against the background",
+        "Small grey descriptive text under pricing cards lacks strong contrast",
+        "Lighter grey text in testimonial cards has weak contrast ratio"
       ],
-      "summary": "The page has generally good structure and clear interactive elements, but suffers from low contrast on secondary text and placeholder fields.",
+      "summary": "The web page generally maintains good structure and interactive clarity, but suffers from several low-contrast grey text and icon elements.",
       "model": "gemini-3.5-flash-lite",
-      "file": "02_lumenpay-website-finance-fintech-lead-cr.png"
+      "file": "25_marin-dental-studio-website-health-welln.png"
     }
   },
-  "default:02": {
+  "default:29": {
     "dataset": "default",
-    "number": 2,
+    "number": 29,
+    "review": {
+      "contrast": 6.0,
+      "text_size": 8.0,
+      "hierarchy": 8.0,
+      "color_independence": 6.0,
+      "interactive_clarity": 6.0,
+      "overall": 6.8,
+      "issue_count": 4,
+      "issues": [
+        "Low contrast grey body text under pricing cards and tables",
+        "Appointment status confirmed indicator relies solely on green colour",
+        "Preview button next to loading state has low contrast",
+        "Secondary navigation links have low contrast against background"
+      ],
+      "summary": "The UI has several minor contrast issues, reliance on colour for status indicators, and some low-contrast secondary buttons.",
+      "model": "gemini-3.5-flash-lite",
+      "file": "29_salonflow-scheduler-webapp-real-estate-l.png"
+    }
+  },
+  "wcag:01": {
+    "dataset": "wcag",
+    "number": 1,
+    "review": {
+      "contrast": 6.0,
+      "text_size": 8.0,
+      "hierarchy": 8.0,
+      "color_independence": 6.0,
+      "interactive_clarity": 8.0,
+      "overall": 7.2,
+      "issue_count": 3,
+      "issues": [
+        "Grey caption text under pricing cards lacks contrast",
+        "Table uses color alone to distinguish status types",
+        "Some grey descriptive text throughout the page has low contrast"
+      ],
+      "summary": "The page has generally good layout and structure, but minor contrast issues and reliance on color in the comparison table impact accessibility.",
+      "model": "gemini-3.5-flash-lite",
+      "file": "01_vectorpilot-ai-website-tech-saas-lead-la.png"
+    }
+  },
+  "wcag:05": {
+    "dataset": "wcag",
+    "number": 5,
+    "review": {
+      "contrast": 6.0,
+      "text_size": 8.0,
+      "hierarchy": 8.0,
+      "color_independence": 6.0,
+      "interactive_clarity": 6.0,
+      "overall": 6.8,
+      "issue_count": 4,
+      "issues": [
+        "Grey caption text under pricing cards lacks contrast",
+        "Error state uses only light red background for indication",
+        "Secondary navigation links have low contrast grey text",
+        "Input placeholder text has insufficient contrast"
+      ],
+      "summary": "The UI exhibits minor contrast issues with grey helper text and relies on color alone for error states.",
+      "model": "gemini-3.5-flash-lite",
+      "file": "05_nimbuscrm-roi-configurator-webapp-tech-s.png"
+    }
+  },
+  "wcag:09": {
+    "dataset": "wcag",
+    "number": 9,
+    "review": {
+      "contrast": 6.0,
+      "text_size": 8.0,
+      "hierarchy": 8.0,
+      "color_independence": 8.0,
+      "interactive_clarity": 8.0,
+      "overall": 7.6,
+      "issue_count": 3,
+      "issues": [
+        "low contrast muted grey meta text under article titles",
+        "low contrast metadata text under downloadable templates",
+        "low contrast footer links and copyright text"
+      ],
+      "summary": "The page has generally good layout and contrast, but several instances of low-contrast muted grey metadata text fail WCAG standards.",
+      "model": "gemini-3.5-flash-lite",
+      "file": "09_work-in-public-website-creative-media-su.png"
+    }
+  },
+  "wcag:13": {
+    "dataset": "wcag",
+    "number": 13,
+    "review": {
+      "contrast": 6.0,
+      "text_size": 6.0,
+      "hierarchy": 8.0,
+      "color_independence": 8.0,
+      "interactive_clarity": 6.0,
+      "overall": 6.8,
+      "issue_count": 3,
+      "issues": [
+        "Grey footer text lacks sufficient contrast against the background",
+        "Light grey form input placeholders do not meet contrast requirements",
+        "Low contrast grey subtitle text under section headings"
+      ],
+      "summary": "The web UI generally maintains good structure and readability, but suffers from low-contrast grey text in subtitles, placeholders, and footers.",
+      "model": "gemini-3.5-flash-lite",
+      "file": "13_forge-labs-website-professional-services.png"
+    }
+  },
+  "wcag:17": {
+    "dataset": "wcag",
+    "number": 17,
+    "review": {
+      "contrast": 6.0,
+      "text_size": 8.0,
+      "hierarchy": 8.0,
+      "color_independence": 6.0,
+      "interactive_clarity": 6.0,
+      "overall": 6.8,
+      "issue_count": 3,
+      "issues": [
+        "Grey secondary metadata text under project cards has insufficient contrast",
+        "Pending Approval and Approved badges rely heavily on color to convey status",
+        "Light blue compliance badge text on dark background has borderline contrast"
+      ],
+      "summary": "The UI maintains a clean layout with good typography, but suffers from low-contrast metadata text and relies partially on color for status indicators.",
+      "model": "gemini-3.5-flash-lite",
+      "file": "17_client-desk-webapp-professional-services.png"
+    }
+  },
+  "wcag:21": {
+    "dataset": "wcag",
+    "number": 21,
+    "review": {
+      "contrast": 6.0,
+      "text_size": 8.0,
+      "hierarchy": 8.0,
+      "color_independence": 8.0,
+      "interactive_clarity": 8.0,
+      "overall": 7.6,
+      "issue_count": 3,
+      "issues": [
+        "Grey subtitle text under hero heading has insufficient contrast",
+        "Footer copyright and link text have low contrast against background",
+        "Light grey secondary button borders lack sufficient contrast"
+      ],
+      "summary": "The page exhibits minor contrast issues with muted grey text and subtle button borders against light backgrounds.",
+      "model": "gemini-3.5-flash-lite",
+      "file": "21_beancraft-subscription-website-hospitali.png"
+    }
+  },
+  "wcag:25": {
+    "dataset": "wcag",
+    "number": 25,
+    "review": {
+      "contrast": 6.0,
+      "text_size": 6.0,
+      "hierarchy": 8.0,
+      "color_independence": 8.0,
+      "interactive_clarity": 8.0,
+      "overall": 7.2,
+      "issue_count": 4,
+      "issues": [
+        "Light grey body text under hero section",
+        "Low-contrast grey star ratings under patient testimonials",
+        "Small body text size in price range descriptions",
+        "Light grey location and hours text in footer"
+      ],
+      "summary": "The page has generally good structure and interactive elements, but suffers from low-contrast text and small font sizes in several sections.",
+      "model": "gemini-3.5-flash-lite",
+      "file": "25_marin-dental-studio-website-health-welln.png"
+    }
+  },
+  "wcag:29": {
+    "dataset": "wcag",
+    "number": 29,
+    "review": {
+      "contrast": 6.0,
+      "text_size": 8.0,
+      "hierarchy": 8.0,
+      "color_independence": 4.0,
+      "interactive_clarity": 6.0,
+      "overall": 6.4,
+      "issue_count": 5,
+      "issues": [
+        "Light grey placeholder text in form inputs",
+        "Status indicated by color alone on appointment badges",
+        "Low contrast grey text on white background in footer",
+        "Red border and text for invalid mobile number field",
+        "Red error banner relying on color for payment alert"
+      ],
+      "summary": "The UI has several accessibility issues including color-only status indicators, low contrast placeholder and footer text, and color-reliant error states.",
+      "model": "gemini-3.5-flash-lite",
+      "file": "29_salonflow-scheduler-webapp-real-estate-l.png"
+    }
+  },
+  "wcag_fault:01": {
+    "dataset": "wcag_fault",
+    "number": 1,
+    "review": {
+      "contrast": 6.0,
+      "text_size": 8.0,
+      "hierarchy": 8.0,
+      "color_independence": 6.0,
+      "interactive_clarity": 8.0,
+      "overall": 7.2,
+      "issue_count": 3,
+      "issues": [
+        "Grey subtitle text under hero heading lacks sufficient contrast",
+        "Comparison table uses only red/blue icons for status without text",
+        "Footer links use light grey text with borderline contrast"
+      ],
+      "summary": "The page has good general structure and text size, but suffers from low-contrast helper text and color-dependent status indicators.",
+      "model": "gemini-3.5-flash-lite",
+      "file": "01_vectorpilot-ai-website-tech-saas-lead-la.png"
+    }
+  },
+  "wcag_fault:05": {
+    "dataset": "wcag_fault",
+    "number": 5,
+    "review": {
+      "contrast": 6.0,
+      "text_size": 8.0,
+      "hierarchy": 8.0,
+      "color_independence": 6.0,
+      "interactive_clarity": 6.0,
+      "overall": 6.8,
+      "issue_count": 5,
+      "issues": [
+        "Grey caption text under pricing cards lacks contrast",
+        "Chart legend uses color-only squares without text markers",
+        "Delete buttons in scenarios table use light red text",
+        "Input slider thumbs have low contrast tracks",
+        "Footer links use very light grey text"
+      ],
+      "summary": "The interface generally follows structure well, but suffers from low-contrast secondary text and color-dependent chart legends.",
+      "model": "gemini-3.5-flash-lite",
+      "file": "05_nimbuscrm-roi-configurator-webapp-tech-s.png"
+    }
+  },
+  "wcag_fault:09": {
+    "dataset": "wcag_fault",
+    "number": 9,
+    "review": {
+      "contrast": 6.0,
+      "text_size": 8.0,
+      "hierarchy": 8.0,
+      "color_independence": 8.0,
+      "interactive_clarity": 6.0,
+      "overall": 7.2,
+      "issue_count": 4,
+      "issues": [
+        "Light grey metadata text throughout the page",
+        "Light grey secondary descriptions under article cards",
+        "Low contrast placeholder text in form fields",
+        "Small unlabelled icon buttons on artifact cards"
+      ],
+      "summary": "The page exhibits minor contrast issues with light grey text and form placeholders, but maintains a generally clean structure.",
+      "model": "gemini-3.5-flash-lite",
+      "file": "09_work-in-public-website-creative-media-su.png"
+    }
+  },
+  "wcag_fault:13": {
+    "dataset": "wcag_fault",
+    "number": 13,
+    "review": {
+      "contrast": 6.0,
+      "text_size": 7.0,
+      "hierarchy": 7.0,
+      "color_independence": 8.0,
+      "interactive_clarity": 6.0,
+      "overall": 6.8,
+      "issue_count": 3,
+      "issues": [
+        "Grey secondary labels and caption text have insufficient contrast against the background",
+        "Form input placeholders have low-contrast text making them difficult to read",
+        "Some form inputs lack clear visible labels outside the input fields"
+      ],
+      "summary": "The page has accessibility issues regarding low-contrast grey text in captions and form placeholders, and missing external labels for form inputs.",
+      "model": "gemini-3.5-flash-lite",
+      "file": "13_forge-labs-website-professional-services.png"
+    }
+  },
+  "wcag_fault:17": {
+    "dataset": "wcag_fault",
+    "number": 17,
+    "review": {
+      "contrast": 6.0,
+      "text_size": 6.0,
+      "hierarchy": 8.0,
+      "color_independence": 6.0,
+      "interactive_clarity": 8.0,
+      "overall": 6.8,
+      "issue_count": 3,
+      "issues": [
+        "Grey secondary metadata text under project cards has insufficient contrast.",
+        "Status badges rely primarily on color to convey state.",
+        "Small body text used in data tables."
+      ],
+      "summary": "The interface has minor contrast issues with metadata and relies on color for status indicators.",
+      "model": "gemini-3.5-flash-lite",
+      "file": "17_client-desk-webapp-professional-services.png"
+    }
+  },
+  "wcag_fault:21": {
+    "dataset": "wcag_fault",
+    "number": 21,
+    "review": {
+      "contrast": 4.0,
+      "text_size": 8.0,
+      "hierarchy": 8.0,
+      "color_independence": 8.0,
+      "interactive_clarity": 10.0,
+      "overall": 7.6,
+      "issue_count": 1,
+      "issues": [
+        "Dark grey heading text against black background fails contrast requirements."
+      ],
+      "summary": "The main heading text has extremely low contrast against the dark background, failing WCAG standards.",
+      "model": "gemini-3.5-flash-lite",
+      "file": "21_beancraft-subscription-website-hospitali.png"
+    }
+  },
+  "wcag_fault:25": {
+    "dataset": "wcag_fault",
+    "number": 25,
     "review": {
       "contrast": 6.0,
       "text_size": 8.0,
@@ -66,12 +483,33 @@
       "overall": 7.6,
       "issue_count": 2,
       "issues": [
-        "Light grey descriptive text under feature cards has insufficient contrast against white background",
-        "Subtle grey footer text lacks adequate contrast ratio against dark background"
+        "low contrast grey subheadings and footer text",
+        "light grey borders on input fields"
       ],
-      "summary": "The web UI generally maintains good structure and readability, but suffers from low-contrast helper text in several sections.",
+      "summary": "The web page generally has good layout and structure, but suffers from low-contrast grey text and form borders.",
       "model": "gemini-3.5-flash-lite",
-      "file": "02_lumenpay-website-finance-fintech-lead-cr.png"
+      "file": "25_marin-dental-studio-website-health-welln.png"
+    }
+  },
+  "wcag_fault:29": {
+    "dataset": "wcag_fault",
+    "number": 29,
+    "review": {
+      "contrast": 6.0,
+      "text_size": 8.0,
+      "hierarchy": 8.0,
+      "color_independence": 8.0,
+      "interactive_clarity": 6.0,
+      "overall": 7.2,
+      "issue_count": 3,
+      "issues": [
+        "Light grey text in appointment details metadata labels and values",
+        "Low contrast grey placeholder text inside form input fields",
+        "Low contrast light grey borders on calendar grid cells"
+      ],
+      "summary": "The interface suffers from low contrast on secondary text elements and form placeholders, failing WCAG standards.",
+      "model": "gemini-3.5-flash-lite",
+      "file": "29_salonflow-scheduler-webapp-real-estate-l.png"
     }
   }
 }
