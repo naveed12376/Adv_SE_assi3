@@ -1,0 +1,392 @@
+[
+  {
+    "index": 1,
+    "name": "01_vectorpilot-ai-website-tech-saas-lead-la",
+    "prompt": "VectorPilot AI — Website, Tech & SaaS, lead: Launch page for a CLI+dashboard that auto-generates OpenAPI clients and prevents drift. Hero promise, 3 benefits, 60-sec tour video. Comparison vs manual/codegen. Lead form (role + work email via Zapier). Logos, quotes, 1-2-3 “How it works,” security notes, pricing teaser to contact sales, FAQ on languages/monorepos/licensing, uptime/SLA trust note.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 161,
+    "files": [
+      "01_vectorpilot-ai-website-tech-saas-lead-la.png"
+    ],
+    "warnings": [],
+    "screenId": "e3959a1564b749b48da666191b5a26d8",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 2,
+    "name": "02_lumenpay-website-finance-fintech-lead-cr",
+    "prompt": "LumenPay — Website, Finance & Fintech, lead: Crypto payroll for global contractors with fiat accounting. Trust headline, 3 outcomes, coverage map with rails/KYC tooltips. Client-side fee calculator (no storage). Short HubSpot lead form. SOC2/ISO link, two quantified minis, QuickBooks/Xero recon, “48-hour” onboarding steps, FAQ on jurisdictions/tax docs, compliance footnote.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 173,
+    "files": [
+      "02_lumenpay-website-finance-fintech-lead-cr.png"
+    ],
+    "warnings": [],
+    "screenId": "29c405b3f7c54ce588489aa81668c692",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 3,
+    "name": "03_crispclinic-website-health-wellness-subs",
+    "prompt": "CrispClinic — Website, Health & Wellness, subscribe: Async primary care with 2-hour responses in approved states. Client-side eligibility check (no storage). 3-step care flow, flat fee, inclusions/exclusions. Clinician creds, data use, testimonials, HIPAA NPP link. Waitlist form to mailing list. “Why now,” FAQ on refunds/prescriptions/limits, emergency disclaimer.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 137,
+    "files": [
+      "03_crispclinic-website-health-wellness-subs.png"
+    ],
+    "warnings": [],
+    "screenId": "f26d25d95d3b40cc946234ddad0d7493",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 4,
+    "name": "04_aeronest-website-hospitality-travel-appl",
+    "prompt": "AeroNest — Website, Hospitality/Travel, apply: Co-branded travel card for off-peak awards. APR-linked hero, 3 benefits, simple redemption explainer, partner logos, sample award carousel. “Am I a fit?” checklist. Non-binding early applications to CRM. Compliance footers, FAQ on credit pulls/fees/partners, risk disclosure on availability.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 163,
+    "files": [
+      "04_aeronest-website-hospitality-travel-appl.png"
+    ],
+    "warnings": [],
+    "screenId": "e552218bb1bf46e7a0dc3eb2949af79e",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 5,
+    "name": "05_nimbuscrm-roi-configurator-webapp-tech-s",
+    "prompt": "NimbusCRM ROI Configurator — Webapp, Tech & SaaS, lead: Gated tool models ROI from team size, close rate, deal volume, value. Real-time ROI/payback, feature packs, save multiple scenarios, export 1-page PDF. Empty/loading/error states. “Request demo” attaches scenario; admins see submitted scenarios; audit trail tracks edits.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 150,
+    "files": [
+      "05_nimbuscrm-roi-configurator-webapp-tech-s.png"
+    ],
+    "warnings": [],
+    "screenId": "6dd36adbab6141d5b1504fe704f955a7",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�iejx)"
+  },
+  {
+    "index": 6,
+    "name": "06_fellowship-intake-portal-webapp-educatio",
+    "prompt": "Fellowship Intake Portal — Webapp, Education & Training, apply: Application system with account/SSO, autosave, validation, uploads. Recommender requests with status. Applicants edit until deadline. Reviewer dashboard with filters and rubric. Checklist, deadline banner, confirmation, CSV export. Privacy summary covers storage and retention.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 157,
+    "files": [
+      "06_fellowship-intake-portal-webapp-educatio.png"
+    ],
+    "warnings": [],
+    "screenId": "beee46ff96414fdb8d5d87a17d918a9d",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 7,
+    "name": "07_the-incident-ledger-website-professional",
+    "prompt": "The Incident Ledger — Website, Professional Services, subscribe: Reliability and postmortem hub for CTOs/SREs. Positioning header, top 3 pillars, on-page filters, author bios, “How we write.” Newsletter signup without local storage. Articles with read time, headings, footnotes, hover glossary. Runbook templates, editorial policy, “Pitch us” form to email, corrections policy.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 163,
+    "files": [
+      "07_the-incident-ledger-website-professional.png"
+    ],
+    "warnings": [],
+    "screenId": "b81e1a69dc6f4fecabab67c2497deb02",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 8,
+    "name": "08_hard-yields-website-finance-fintech-subs",
+    "prompt": "Hard Yields — Website, Finance & Fintech, subscribe: Weekly macro/fixed-income for operators/CFOs. Latest issue with chart images and thesis. Archive with theme filters. “Primer” collection. Double opt-in subscribe, editorial calendar, “What we got wrong.” Articles support footnotes and linkable headings, with short disclosures on conflicts and data sources.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 146,
+    "files": [
+      "08_hard-yields-website-finance-fintech-subs.png"
+    ],
+    "warnings": [],
+    "screenId": "a391e524b1e64a9faa06062e1757d7aa",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 9,
+    "name": "09_work-in-public-website-creative-media-su",
+    "prompt": "Work in Public — Website, Creative & Media, subscribe: Essays on design leadership and transitions. Manifesto header, most-shared pieces, frameworks, starter reading list. Author profile, speaking topics with email inquiry. Newsletter signup, “Start here” series, resources one-pagers. Lightweight third-party comments, moderation and errata policy.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 161,
+    "files": [
+      "09_work-in-public-website-creative-media-su.png"
+    ],
+    "warnings": [],
+    "screenId": "273ca8b05fc947c88daf1f06dc231d14",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 10,
+    "name": "10_clinic-compass-website-health-wellness-i",
+    "prompt": "Clinic Compass — Website, Health & Wellness, informational: Patient education hub. Topic index by age/condition. Articles include plain summary, prep checklist, timeline. Printable PDFs, glossary, EN/ES toggle. “Find a clinic” link off-site. Accessibility features, review dates, editorial standards citing medical reviewers and revision history.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 179,
+    "files": [
+      "10_clinic-compass-website-health-wellness-i.png"
+    ],
+    "warnings": [],
+    "screenId": "11617fd14cad47b6a01e292cc38e2aa3",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 11,
+    "name": "11_research-reader-webapp-education-trainin",
+    "prompt": "Research Reader — Webapp, Education & Training, subscribe: reading app to save/tag/annotate. Library with search/filters and empty state. Article view with highlights, notes, related items. Collections, share read-only links, export notes to Markdown. URL validation, loading, error states. Account settings incl. passwordless; sync across devices; privacy summary.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 135,
+    "files": [
+      "11_research-reader-webapp-education-trainin.png"
+    ],
+    "warnings": [],
+    "screenId": "ccd7caca4df949e0879406d0a8a977c7",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�iejx)"
+  },
+  {
+    "index": 12,
+    "name": "12_op-ed-commons-webapp-nonprofit-public-ap",
+    "prompt": "Op-Ed Commons — Webapp, Nonprofit/Public, apply: Community op-ed portal. Author registration/profile with headshot and byline validation. Draft editor with autosave, word count, policy checklist. Submission status with feedback, revisions, deadlines. Editor moderation queue with filters. Empty/loading/error states. Withdraw/resubmit, publishing guidelines, email notifications, transparency page.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 145,
+    "files": [
+      "12_op-ed-commons-webapp-nonprofit-public-ap.png"
+    ],
+    "warnings": [],
+    "screenId": "dbad699af60d42af8c74fc41386bd9c9",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�iejx)"
+  },
+  {
+    "index": 13,
+    "name": "13_forge-labs-website-professional-services",
+    "prompt": "Forge Labs — Website, Professional Services, lead: Product studio portfolio. Positioning line, grid of short case studies (problem/approach/outcome/metric). Services summary, engagement model, “scope in 2 weeks.” Email contact form, testimonials, logos. Methodology (discovery, sprints, delivery). Procurement FAQ on security/MSAs.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 125,
+    "files": [
+      "13_forge-labs-website-professional-services.png"
+    ],
+    "warnings": [],
+    "screenId": "92e0525609e9479681c7a914634c7d2b",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 14,
+    "name": "14_peakframe-website-creative-media-booking",
+    "prompt": "PeakFrame — Website, Creative & Media, booking: Photography portfolio. Curated galleries, bio, location. Packages with day rates, inquiry form to email. Client list, press, “how a shoot works” timeline. Delivery FAQ on rights/turnaround/revisions. No accounts. Prep-guide PDF to streamline shoots.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 182,
+    "files": [
+      "14_peakframe-website-creative-media-booking.png"
+    ],
+    "warnings": [],
+    "screenId": "f3ff1dcfa61a479c9ae01b5f9c583a82",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 15,
+    "name": "15_civicworks-impact-website-nonprofit-publ",
+    "prompt": "CivicWorks Impact — Website, Nonprofit/Public, donate: Outcomes portal for education programs. Mission, annual highlights, project pages with goals/partners/results. Donation via third-party. Light newsroom, board/staff. Downloadable annual reports, funds-use pie chart image. Volunteer interest to email. Transparency with Form 990 links and program-overhead ratios.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 159,
+    "files": [
+      "15_civicworks-impact-website-nonprofit-publ.png"
+    ],
+    "warnings": [],
+    "screenId": "3369facc1d694d2e96a28ad80854802c",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 16,
+    "name": "16_stature-legal-website-professional-servi",
+    "prompt": "Stature Legal — Website, Professional Services, lead: Litigation firm results library. Categorized outcomes, representative matters, attorney bios. “Why us” differentiators, compliance disclaimer. Email contact form, newsroom, conflicts policy, accessibility. Jurisdiction map, FAQ on engagement, retainers, timelines.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 142,
+    "files": [
+      "16_stature-legal-website-professional-servi.png"
+    ],
+    "warnings": [],
+    "screenId": "8d472f07da4a48bd8789de4c86b29c71",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 17,
+    "name": "17_client-desk-webapp-professional-services",
+    "prompt": "Client Desk — Webapp, Professional Services, apply: Client portal, without login. Project list and empty state. Project view tabs for scope, files, feedback, billing. Approve milestones, upload assets. Validation, loading, error handling. Role-based permissions, notifications, invoice PDFs. SLA acknowledgment on approvals.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 176,
+    "files": [
+      "17_client-desk-webapp-professional-services.png"
+    ],
+    "warnings": [],
+    "screenId": "929b442aa35b436fb2410a672beb63b0",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�iejx)"
+  },
+  {
+    "index": 18,
+    "name": "18_framenotes-webapp-creative-media-lead-vi",
+    "prompt": "FrameNotes — Webapp, Creative & Media, lead: Video review app. Dashboard, frame-accurate comments, tasks, version compare, resolve state. Comment length validation, drag-drop uploads with progress, encode error handling. Empty/loading states. Export comment timelines to PDF. Roles to lock versions. Usage meter for plan limits.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 162,
+    "files": [
+      "18_framenotes-webapp-creative-media-lead-vi.png"
+    ],
+    "warnings": [],
+    "screenId": "777da2927c314e419ecb417070b0e213",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�iejx)"
+  },
+  {
+    "index": 19,
+    "name": "19_arcade-keys-website-retail-e-commerce-pu",
+    "prompt": "Arcade Keys — Website, Retail & E-commerce, purchase: Digital synth preset packs. Product grid with audio demos, details, licensing. Stripe-hosted checkout. Bundle promo, DAW compatibility FAQ. Support contact email. Clear refund/download policies, creator bio. “Try 5 free” sampler via external email capture.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 177,
+    "files": [
+      "19_arcade-keys-website-retail-e-commerce-pu.png"
+    ],
+    "warnings": [],
+    "screenId": "df1538273a104782a1b815f73bdda1e8",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 20,
+    "name": "20_trailsmith-website-retail-e-commerce-pur",
+    "prompt": "TrailSmith — Website, Retail & E-commerce, purchase: Mini shop with 12 SKUs. Size/fit guides, shipping/returns. External checkout. Spec sheet PDFs, care instructions, sustainability note. Size-finder chart, drops email capture, warranty blurb, certified materials badge. Fit-question form to support. Plain, practical copy.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 228,
+    "files": [
+      "20_trailsmith-website-retail-e-commerce-pur.png"
+    ],
+    "warnings": [],
+    "screenId": "90dee1daf5384c8bb4fa9aa2c31b84da",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 21,
+    "name": "21_beancraft-subscription-website-hospitali",
+    "prompt": "BeanCraft Subscription — Website, Hospitality/Travel, subscribe: Coffee subscription. Explain roasts, sourcing, cadence. Three plans; Stripe checkout. Roaster profile, brew guide PDF, shipping schedule. “Pause anytime,” FAQ on freshness/grinding. No accounts. Sustainability on farms, certifications, packaging.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 152,
+    "files": [
+      "21_beancraft-subscription-website-hospitali.png"
+    ],
+    "warnings": [],
+    "screenId": "9e50d2b99cab4ad785718504cc05d5ad",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 22,
+    "name": "22_glowlab-website-retail-e-commerce-purcha",
+    "prompt": "GlowLab — Website, Retail & E-commerce, purchase: Skincare kits. Client-side, diagnosis-free quiz (no storage). Three curated kits with ingredients and routine steps. External checkout. Advisory board, safety notices, before/after with consent. Shipping/returns, contact form, ingredient glossary to reduce support.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 184,
+    "files": [
+      "22_glowlab-website-retail-e-commerce-purcha.png"
+    ],
+    "warnings": [],
+    "screenId": "421511e125f94ed7a2ff43c18cc0f68f",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 23,
+    "name": "23_promerch-wholesale-webapp-retail-e-comme",
+    "prompt": "ProMerch Wholesale — Webapp, Retail & E-commerce, apply: B2B merch portal. Apply with tax ID; admins approve. Catalog with tiered pricing and inventory badges. Order builder with saved carts, PO uploads, address book. Loading skeletons, validation on qty/ship dates, payment error states. Order history, invoice downloads, tracking, quotes, reorder, enterprise approvals.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 189,
+    "files": [
+      "23_promerch-wholesale-webapp-retail-e-comme.png"
+    ],
+    "warnings": [],
+    "screenId": "39aa2bb60910438d8632ef44532400be",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�iejx)"
+  },
+  {
+    "index": 24,
+    "name": "24_coursemarket-learn-webapp-education-trai",
+    "prompt": "CourseMarket Learn — Webapp, Education & Training, purchase: Small paid-course marketplace. Catalog with search/tags. Course detail with curriculum and previews. Checkout then progress dashboard saving completion and notes. Account creation validation, lesson loading indicators, video error handling. Receipts, certificates. Instructor tools, draft/publish, refunds and quality guidelines.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 186,
+    "files": [
+      "24_coursemarket-learn-webapp-education-trai.png"
+    ],
+    "warnings": [],
+    "screenId": "ad3f73f983324c5396d261b3c0804b0d",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�iejx)"
+  },
+  {
+    "index": 25,
+    "name": "25_marin-dental-studio-website-health-welln",
+    "prompt": "Marin Dental Studio — Website, Health & Wellness, booking: Clinic site. Services with price ranges, insurance, bios. Photo tour, accessibility. External scheduling. New-patient intake PDF, post-visit care library. Reviews strip, contact form. Emergency protocol and after-hours instructions. Clear, low-jargon copy.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 193,
+    "files": [
+      "25_marin-dental-studio-website-health-welln.png"
+    ],
+    "warnings": [],
+    "screenId": "c8a6ae5d0ad94d79ac9e0a0313459e88",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 26,
+    "name": "26_copperpan-bistro-website-hospitality-tra",
+    "prompt": "CopperPan Bistro — Website, Hospitality/Travel, booking: Bistro site. Seasonal menu, chef story, gallery. Hours, map, special events. External reservations. Private dining inquiry, press kit download. Dietary tags, newsletter signup. Sourcing note on farms/seafood. Parking/transit guide for first-timers.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 204,
+    "files": [
+      "26_copperpan-bistro-website-hospitality-tra.png"
+    ],
+    "warnings": [],
+    "screenId": "2281b075a31640b9852a030995040848",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 27,
+    "name": "27_fixright-hvac-website-real-estate-local-",
+    "prompt": "FixRight HVAC — Website, Real Estate & Local Services, lead: HVAC services site. Emergency window, service area map, financing partners. Quote form with required fields and photo upload to dispatcher. Maintenance plan summaries, warranty FAQ. License/insurance badges. No stored quotes. Seasonal tips and pre-visit checklist.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 184,
+    "files": [
+      "27_fixright-hvac-website-real-estate-local-.png"
+    ],
+    "warnings": [],
+    "screenId": "c2881ca2c87b422990f95043ad83a68b",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 28,
+    "name": "28_paws-co-grooming-website-real-estate-loc",
+    "prompt": "Paws & Co Grooming — Website, Real Estate & Local Services, booking: Grooming salon site. Service menu, breed notes, gallery. External scheduler. First-visit checklist PDF, vaccine requirements, policy page. Loyalty punch-card, email reminders capture. Pricing clarity by breed/coat. Safety note for seniors/anxious pets.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 170,
+    "files": [
+      "28_paws-co-grooming-website-real-estate-loc.png"
+    ],
+    "warnings": [],
+    "screenId": "836b1553294447a3ad7cbde88705088e",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 29,
+    "name": "29_salonflow-scheduler-webapp-real-estate-l",
+    "prompt": "SalonFlow Scheduler — Webapp, Real Estate & Local Services, booking: Scheduling app. Client signup and verification, profile. Calendar with stylist filters. Appointment details, reschedule/cancel. Clients see history and saved cards; stylists see daily load. Empty/loading states. Error handling for bookings/payments. Reminders, profile edits, stylist admin, utilization/no-show reports.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 164,
+    "files": [
+      "29_salonflow-scheduler-webapp-real-estate-l.png"
+    ],
+    "warnings": [],
+    "screenId": "7a7a58ef0aa54faf9ed76e9b18333b7f",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�iejx)"
+  },
+  {
+    "index": 30,
+    "name": "30_neighborhood-tutor-hub-webapp-education-",
+    "prompt": "Neighborhood Tutor Hub — Webapp, Education & Training, apply: Two-sided tutoring portal. Student/parent signup with profile and subjects. Browse tutors with filters and availability; empty state when none match. Request session with confirmation/messages. Tutors manage bios, rates, calendar; approvals for new tutors. Loading indicators, error states, session ledger with receipts. Safety and dispute policy.\r\n\r\nAccessibility requirements (WCAG 2.2 AA): text must have a contrast ratio of at least 4.5:1 against its background (3:1 for large text); buttons, input borders, icons and chart elements must have at least 3:1 contrast against adjacent colours; body text must be at least 16px with a line height of at least 1.5, and the layout must stay readable when text is resized to 200%; every clickable or tappable control must be at least 24x24 px; never use colour as the only way to show errors, status, required fields or selected states; every form field needs a visible label and every section a clear heading in a logical order; use live text, never images of text.",
+    "status": "failed",
+    "seconds": 180,
+    "files": [
+      "30_neighborhood-tutor-hub-webapp-education-.png"
+    ],
+    "warnings": [],
+    "screenId": "ba3db46f6b9d49dc81dab34cb942b633",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  }
+]

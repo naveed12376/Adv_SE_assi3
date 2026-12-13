@@ -1,0 +1,77 @@
+{
+  "default:01": {
+    "dataset": "default",
+    "number": 1,
+    "review": {
+      "contrast": 9.0,
+      "text_size": 9.0,
+      "hierarchy": 9.0,
+      "color_independence": 9.0,
+      "interactive_clarity": 9.0,
+      "overall": 9.0,
+      "issue_count": 0,
+      "issues": [],
+      "summary": "The web page is well-structured and follows high accessibility standards with no significant visible issues.",
+      "model": "gemini-3.5-flash-lite",
+      "file": "01_vectorpilot-ai-website-tech-saas-lead-la.png"
+    }
+  },
+  "wcag_fault:01": {
+    "dataset": "wcag_fault",
+    "number": 1,
+    "review": {
+      "contrast": 9.0,
+      "text_size": 9.0,
+      "hierarchy": 9.0,
+      "color_independence": 9.0,
+      "interactive_clarity": 9.0,
+      "overall": 9.0,
+      "issue_count": 0,
+      "issues": [],
+      "summary": "The web page demonstrates excellent accessibility compliance with clear contrast, strong text readability, and well-structured interactive elements.",
+      "model": "gemini-3.5-flash-lite",
+      "file": "01_vectorpilot-ai-website-tech-saas-lead-la.png"
+    }
+  },
+  "wcag_fault:02": {
+    "dataset": "wcag_fault",
+    "number": 2,
+    "review": {
+      "contrast": 6.0,
+      "text_size": 8.0,
+      "hierarchy": 8.0,
+      "color_independence": 8.0,
+      "interactive_clarity": 8.0,
+      "overall": 7.6,
+      "issue_count": 3,
+      "issues": [
+        "light grey body text under calculator description",
+        "light grey placeholder text in input fields",
+        "muted subtitle text under regional coverage section"
+      ],
+      "summary": "The page has generally good structure and clear interactive elements, but suffers from low contrast on secondary text and placeholder fields.",
+      "model": "gemini-3.5-flash-lite",
+      "file": "02_lumenpay-website-finance-fintech-lead-cr.png"
+    }
+  },
+  "default:02": {
+    "dataset": "default",
+    "number": 2,
+    "review": {
+      "contrast": 6.0,
+      "text_size": 8.0,
+      "hierarchy": 8.0,
+      "color_independence": 8.0,
+      "interactive_clarity": 8.0,
+      "overall": 7.6,
+      "issue_count": 2,
+      "issues": [
+        "Light grey descriptive text under feature cards has insufficient contrast against white background",
+        "Subtle grey footer text lacks adequate contrast ratio against dark background"
+      ],
+      "summary": "The web UI generally maintains good structure and readability, but suffers from low-contrast helper text in several sections.",
+      "model": "gemini-3.5-flash-lite",
+      "file": "02_lumenpay-website-finance-fintech-lead-cr.png"
+    }
+  }
+}

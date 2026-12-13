@@ -1,0 +1,10 @@
+langgraph
+langchain
+langchain-core
+langchain-google-genai
+pandas
+openpyxl
+beautifulsoup4
+matplotlib
+python-dotenv
+pillow

@@ -1,0 +1,7 @@
+.env
+venv/
+node_modules/
+__pycache__/
+*.zip
+*.tmp
+.ipynb_checkpoints/

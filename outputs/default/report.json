@@ -1,0 +1,392 @@
+[
+  {
+    "index": 1,
+    "name": "01_vectorpilot-ai-website-tech-saas-lead-la",
+    "prompt": "VectorPilot AI — Website, Tech & SaaS, lead: Launch page for a CLI+dashboard that auto-generates OpenAPI clients and prevents drift. Hero promise, 3 benefits, 60-sec tour video. Comparison vs manual/codegen. Lead form (role + work email via Zapier). Logos, quotes, 1-2-3 “How it works,” security notes, pricing teaser to contact sales, FAQ on languages/monorepos/licensing, uptime/SLA trust note.",
+    "status": "failed",
+    "seconds": 143,
+    "files": [
+      "01_vectorpilot-ai-website-tech-saas-lead-la.png"
+    ],
+    "warnings": [],
+    "screenId": "40448b16b4ad490d88bec5a2fb67ffc5",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 2,
+    "name": "02_lumenpay-website-finance-fintech-lead-cr",
+    "prompt": "LumenPay — Website, Finance & Fintech, lead: Crypto payroll for global contractors with fiat accounting. Trust headline, 3 outcomes, coverage map with rails/KYC tooltips. Client-side fee calculator (no storage). Short HubSpot lead form. SOC2/ISO link, two quantified minis, QuickBooks/Xero recon, “48-hour” onboarding steps, FAQ on jurisdictions/tax docs, compliance footnote.",
+    "status": "failed",
+    "seconds": 152,
+    "files": [
+      "02_lumenpay-website-finance-fintech-lead-cr.png"
+    ],
+    "warnings": [],
+    "screenId": "907ae18bec9642cbb2bfe510db78bbd6",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 3,
+    "name": "03_crispclinic-website-health-wellness-subs",
+    "prompt": "CrispClinic — Website, Health & Wellness, subscribe: Async primary care with 2-hour responses in approved states. Client-side eligibility check (no storage). 3-step care flow, flat fee, inclusions/exclusions. Clinician creds, data use, testimonials, HIPAA NPP link. Waitlist form to mailing list. “Why now,” FAQ on refunds/prescriptions/limits, emergency disclaimer.",
+    "status": "failed",
+    "seconds": 149,
+    "files": [
+      "03_crispclinic-website-health-wellness-subs.png"
+    ],
+    "warnings": [],
+    "screenId": "742bed3b5e5e4fc18d5476fa5eba4551",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 4,
+    "name": "04_aeronest-website-hospitality-travel-appl",
+    "prompt": "AeroNest — Website, Hospitality/Travel, apply: Co-branded travel card for off-peak awards. APR-linked hero, 3 benefits, simple redemption explainer, partner logos, sample award carousel. “Am I a fit?” checklist. Non-binding early applications to CRM. Compliance footers, FAQ on credit pulls/fees/partners, risk disclosure on availability.",
+    "status": "failed",
+    "seconds": 146,
+    "files": [
+      "04_aeronest-website-hospitality-travel-appl.png"
+    ],
+    "warnings": [],
+    "screenId": "a0214fd648c1440d89ce4b7835e9d2d2",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�iejx)"
+  },
+  {
+    "index": 5,
+    "name": "05_nimbuscrm-roi-configurator-webapp-tech-s",
+    "prompt": "NimbusCRM ROI Configurator — Webapp, Tech & SaaS, lead: Gated tool models ROI from team size, close rate, deal volume, value. Real-time ROI/payback, feature packs, save multiple scenarios, export 1-page PDF. Empty/loading/error states. “Request demo” attaches scenario; admins see submitted scenarios; audit trail tracks edits.",
+    "status": "failed",
+    "seconds": 126,
+    "files": [
+      "05_nimbuscrm-roi-configurator-webapp-tech-s.png"
+    ],
+    "warnings": [],
+    "screenId": "3c085699b7f64480a2cdb3515ba87f6f",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 6,
+    "name": "06_fellowship-intake-portal-webapp-educatio",
+    "prompt": "Fellowship Intake Portal — Webapp, Education & Training, apply: Application system with account/SSO, autosave, validation, uploads. Recommender requests with status. Applicants edit until deadline. Reviewer dashboard with filters and rubric. Checklist, deadline banner, confirmation, CSV export. Privacy summary covers storage and retention.",
+    "status": "failed",
+    "seconds": 137,
+    "files": [
+      "06_fellowship-intake-portal-webapp-educatio.png"
+    ],
+    "warnings": [],
+    "screenId": "65d1aa43db734d6b8615159b416da34d",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�iejx)"
+  },
+  {
+    "index": 7,
+    "name": "07_the-incident-ledger-website-professional",
+    "prompt": "The Incident Ledger — Website, Professional Services, subscribe: Reliability and postmortem hub for CTOs/SREs. Positioning header, top 3 pillars, on-page filters, author bios, “How we write.” Newsletter signup without local storage. Articles with read time, headings, footnotes, hover glossary. Runbook templates, editorial policy, “Pitch us” form to email, corrections policy.",
+    "status": "failed",
+    "seconds": 154,
+    "files": [
+      "07_the-incident-ledger-website-professional.png"
+    ],
+    "warnings": [],
+    "screenId": "d89016c36f374e859041ed3a4cc9b173",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 8,
+    "name": "08_hard-yields-website-finance-fintech-subs",
+    "prompt": "Hard Yields — Website, Finance & Fintech, subscribe: Weekly macro/fixed-income for operators/CFOs. Latest issue with chart images and thesis. Archive with theme filters. “Primer” collection. Double opt-in subscribe, editorial calendar, “What we got wrong.” Articles support footnotes and linkable headings, with short disclosures on conflicts and data sources.",
+    "status": "failed",
+    "seconds": 131,
+    "files": [
+      "08_hard-yields-website-finance-fintech-subs.png"
+    ],
+    "warnings": [],
+    "screenId": "d0dda400d4d9484684a7ee191496eb93",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 9,
+    "name": "09_work-in-public-website-creative-media-su",
+    "prompt": "Work in Public — Website, Creative & Media, subscribe: Essays on design leadership and transitions. Manifesto header, most-shared pieces, frameworks, starter reading list. Author profile, speaking topics with email inquiry. Newsletter signup, “Start here” series, resources one-pagers. Lightweight third-party comments, moderation and errata policy.",
+    "status": "failed",
+    "seconds": 155,
+    "files": [
+      "09_work-in-public-website-creative-media-su.png"
+    ],
+    "warnings": [],
+    "screenId": "1d6750755618433bb24ebc736d710999",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 10,
+    "name": "10_clinic-compass-website-health-wellness-i",
+    "prompt": "Clinic Compass — Website, Health & Wellness, informational: Patient education hub. Topic index by age/condition. Articles include plain summary, prep checklist, timeline. Printable PDFs, glossary, EN/ES toggle. “Find a clinic” link off-site. Accessibility features, review dates, editorial standards citing medical reviewers and revision history.",
+    "status": "failed",
+    "seconds": 161,
+    "files": [
+      "10_clinic-compass-website-health-wellness-i.png"
+    ],
+    "warnings": [],
+    "screenId": "71c64eea559f43dc82d1f6b4fa01b154",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 11,
+    "name": "11_research-reader-webapp-education-trainin",
+    "prompt": "Research Reader — Webapp, Education & Training, subscribe: reading app to save/tag/annotate. Library with search/filters and empty state. Article view with highlights, notes, related items. Collections, share read-only links, export notes to Markdown. URL validation, loading, error states. Account settings incl. passwordless; sync across devices; privacy summary.",
+    "status": "failed",
+    "seconds": 133,
+    "files": [
+      "11_research-reader-webapp-education-trainin.png"
+    ],
+    "warnings": [],
+    "screenId": "c5a7280602df47d4831db88b6a01992c",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�iejx)"
+  },
+  {
+    "index": 12,
+    "name": "12_op-ed-commons-webapp-nonprofit-public-ap",
+    "prompt": "Op-Ed Commons — Webapp, Nonprofit/Public, apply: Community op-ed portal. Author registration/profile with headshot and byline validation. Draft editor with autosave, word count, policy checklist. Submission status with feedback, revisions, deadlines. Editor moderation queue with filters. Empty/loading/error states. Withdraw/resubmit, publishing guidelines, email notifications, transparency page.",
+    "status": "failed",
+    "seconds": 151,
+    "files": [
+      "12_op-ed-commons-webapp-nonprofit-public-ap.png"
+    ],
+    "warnings": [],
+    "screenId": "6cb18ce5fd6142e4b57a3ec77676b332",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 13,
+    "name": "13_forge-labs-website-professional-services",
+    "prompt": "Forge Labs — Website, Professional Services, lead: Product studio portfolio. Positioning line, grid of short case studies (problem/approach/outcome/metric). Services summary, engagement model, “scope in 2 weeks.” Email contact form, testimonials, logos. Methodology (discovery, sprints, delivery). Procurement FAQ on security/MSAs.",
+    "status": "failed",
+    "seconds": 137,
+    "files": [
+      "13_forge-labs-website-professional-services.png"
+    ],
+    "warnings": [],
+    "screenId": "0decd060884746c8b7456f39d9d7fc2e",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 14,
+    "name": "14_peakframe-website-creative-media-booking",
+    "prompt": "PeakFrame — Website, Creative & Media, booking: Photography portfolio. Curated galleries, bio, location. Packages with day rates, inquiry form to email. Client list, press, “how a shoot works” timeline. Delivery FAQ on rights/turnaround/revisions. No accounts. Prep-guide PDF to streamline shoots.",
+    "status": "failed",
+    "seconds": 155,
+    "files": [
+      "14_peakframe-website-creative-media-booking.png"
+    ],
+    "warnings": [],
+    "screenId": "4c033bc01af346cbb149ae1393c05bcb",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 15,
+    "name": "15_civicworks-impact-website-nonprofit-publ",
+    "prompt": "CivicWorks Impact — Website, Nonprofit/Public, donate: Outcomes portal for education programs. Mission, annual highlights, project pages with goals/partners/results. Donation via third-party. Light newsroom, board/staff. Downloadable annual reports, funds-use pie chart image. Volunteer interest to email. Transparency with Form 990 links and program-overhead ratios.",
+    "status": "failed",
+    "seconds": 147,
+    "files": [
+      "15_civicworks-impact-website-nonprofit-publ.jpg"
+    ],
+    "warnings": [],
+    "screenId": "b0dd582755b04cffa2c4013366857507",
+    "error": "Tool Call Failed [get_screen]: Request contains an invalid argument."
+  },
+  {
+    "index": 16,
+    "name": "16_stature-legal-website-professional-servi",
+    "prompt": "Stature Legal — Website, Professional Services, lead: Litigation firm results library. Categorized outcomes, representative matters, attorney bios. “Why us” differentiators, compliance disclaimer. Email contact form, newsroom, conflicts policy, accessibility. Jurisdiction map, FAQ on engagement, retainers, timelines.",
+    "status": "failed",
+    "seconds": 464,
+    "files": [
+      "16_stature-legal-website-professional-servi.png"
+    ],
+    "warnings": [],
+    "screenId": "6ce373e760204a0c87b0e5db1516ba6e",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 17,
+    "name": "17_client-desk-webapp-professional-services",
+    "prompt": "Client Desk — Webapp, Professional Services, apply: Client portal, without login. Project list and empty state. Project view tabs for scope, files, feedback, billing. Approve milestones, upload assets. Validation, loading, error handling. Role-based permissions, notifications, invoice PDFs. SLA acknowledgment on approvals.",
+    "status": "failed",
+    "seconds": 131,
+    "files": [
+      "17_client-desk-webapp-professional-services.png"
+    ],
+    "warnings": [],
+    "screenId": "657c318c5a3a4767abd095947e0bdf97",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�iejx)"
+  },
+  {
+    "index": 18,
+    "name": "18_framenotes-webapp-creative-media-lead-vi",
+    "prompt": "FrameNotes — Webapp, Creative & Media, lead: Video review app. Dashboard, frame-accurate comments, tasks, version compare, resolve state. Comment length validation, drag-drop uploads with progress, encode error handling. Empty/loading states. Export comment timelines to PDF. Roles to lock versions. Usage meter for plan limits.",
+    "status": "failed",
+    "seconds": 152,
+    "files": [
+      "18_framenotes-webapp-creative-media-lead-vi.png"
+    ],
+    "warnings": [],
+    "screenId": "9e3a4dccef1e43d4928d9f3cba92a03e",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 19,
+    "name": "19_arcade-keys-website-retail-e-commerce-pu",
+    "prompt": "Arcade Keys — Website, Retail & E-commerce, purchase: Digital synth preset packs. Product grid with audio demos, details, licensing. Stripe-hosted checkout. Bundle promo, DAW compatibility FAQ. Support contact email. Clear refund/download policies, creator bio. “Try 5 free” sampler via external email capture.",
+    "status": "failed",
+    "seconds": 171,
+    "files": [
+      "19_arcade-keys-website-retail-e-commerce-pu.png"
+    ],
+    "warnings": [],
+    "screenId": "d5045208608b473eaf9e2f6e1e4516fb",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 20,
+    "name": "20_trailsmith-website-retail-e-commerce-pur",
+    "prompt": "TrailSmith — Website, Retail & E-commerce, purchase: Mini shop with 12 SKUs. Size/fit guides, shipping/returns. External checkout. Spec sheet PDFs, care instructions, sustainability note. Size-finder chart, drops email capture, warranty blurb, certified materials badge. Fit-question form to support. Plain, practical copy.",
+    "status": "failed",
+    "seconds": 196,
+    "files": [
+      "20_trailsmith-website-retail-e-commerce-pur.png"
+    ],
+    "warnings": [],
+    "screenId": "1bee7c3a31e14c1dbc74d1c64cbb5681",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 21,
+    "name": "21_beancraft-subscription-website-hospitali",
+    "prompt": "BeanCraft Subscription — Website, Hospitality/Travel, subscribe: Coffee subscription. Explain roasts, sourcing, cadence. Three plans; Stripe checkout. Roaster profile, brew guide PDF, shipping schedule. “Pause anytime,” FAQ on freshness/grinding. No accounts. Sustainability on farms, certifications, packaging.",
+    "status": "failed",
+    "seconds": 164,
+    "files": [
+      "21_beancraft-subscription-website-hospitali.png"
+    ],
+    "warnings": [],
+    "screenId": "909be1b2833c4568bb639014696d2855",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 22,
+    "name": "22_glowlab-website-retail-e-commerce-purcha",
+    "prompt": "GlowLab — Website, Retail & E-commerce, purchase: Skincare kits. Client-side, diagnosis-free quiz (no storage). Three curated kits with ingredients and routine steps. External checkout. Advisory board, safety notices, before/after with consent. Shipping/returns, contact form, ingredient glossary to reduce support.",
+    "status": "failed",
+    "seconds": 185,
+    "files": [
+      "22_glowlab-website-retail-e-commerce-purcha.png"
+    ],
+    "warnings": [],
+    "screenId": "4b496fb8c1ec4fe38f91de177bd42894",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 23,
+    "name": "23_promerch-wholesale-webapp-retail-e-comme",
+    "prompt": "ProMerch Wholesale — Webapp, Retail & E-commerce, apply: B2B merch portal. Apply with tax ID; admins approve. Catalog with tiered pricing and inventory badges. Order builder with saved carts, PO uploads, address book. Loading skeletons, validation on qty/ship dates, payment error states. Order history, invoice downloads, tracking, quotes, reorder, enterprise approvals.",
+    "status": "failed",
+    "seconds": 215,
+    "files": [
+      "23_promerch-wholesale-webapp-retail-e-comme.png"
+    ],
+    "warnings": [],
+    "screenId": "531d7a087793452aa96270598a5939c9",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�iejx)"
+  },
+  {
+    "index": 24,
+    "name": "24_coursemarket-learn-webapp-education-trai",
+    "prompt": "CourseMarket Learn — Webapp, Education & Training, purchase: Small paid-course marketplace. Catalog with search/tags. Course detail with curriculum and previews. Checkout then progress dashboard saving completion and notes. Account creation validation, lesson loading indicators, video error handling. Receipts, certificates. Instructor tools, draft/publish, refunds and quality guidelines.",
+    "status": "failed",
+    "seconds": 164,
+    "files": [
+      "24_coursemarket-learn-webapp-education-trai.png"
+    ],
+    "warnings": [],
+    "screenId": "49fa95b7efb54d1695ff46ad51bf313e",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 25,
+    "name": "25_marin-dental-studio-website-health-welln",
+    "prompt": "Marin Dental Studio — Website, Health & Wellness, booking: Clinic site. Services with price ranges, insurance, bios. Photo tour, accessibility. External scheduling. New-patient intake PDF, post-visit care library. Reviews strip, contact form. Emergency protocol and after-hours instructions. Clear, low-jargon copy.",
+    "status": "failed",
+    "seconds": 151,
+    "files": [
+      "25_marin-dental-studio-website-health-welln.png"
+    ],
+    "warnings": [],
+    "screenId": "6514f08db6ea4923b8f650e3af18f768",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 26,
+    "name": "26_copperpan-bistro-website-hospitality-tra",
+    "prompt": "CopperPan Bistro — Website, Hospitality/Travel, booking: Bistro site. Seasonal menu, chef story, gallery. Hours, map, special events. External reservations. Private dining inquiry, press kit download. Dietary tags, newsletter signup. Sourcing note on farms/seafood. Parking/transit guide for first-timers.",
+    "status": "failed",
+    "seconds": 188,
+    "files": [
+      "26_copperpan-bistro-website-hospitality-tra.png"
+    ],
+    "warnings": [],
+    "screenId": "bd12dc57967844929ba8daa4310576e2",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 27,
+    "name": "27_fixright-hvac-website-real-estate-local-",
+    "prompt": "FixRight HVAC — Website, Real Estate & Local Services, lead: HVAC services site. Emergency window, service area map, financing partners. Quote form with required fields and photo upload to dispatcher. Maintenance plan summaries, warranty FAQ. License/insurance badges. No stored quotes. Seasonal tips and pre-visit checklist.",
+    "status": "failed",
+    "seconds": 154,
+    "files": [
+      "27_fixright-hvac-website-real-estate-local-.png"
+    ],
+    "warnings": [],
+    "screenId": "d4ca59aa450f46c2b221c76b499f5e35",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 28,
+    "name": "28_paws-co-grooming-website-real-estate-loc",
+    "prompt": "Paws & Co Grooming — Website, Real Estate & Local Services, booking: Grooming salon site. Service menu, breed notes, gallery. External scheduler. First-visit checklist PDF, vaccine requirements, policy page. Loyalty punch-card, email reminders capture. Pricing clarity by breed/coat. Safety note for seniors/anxious pets.",
+    "status": "failed",
+    "seconds": 148,
+    "files": [
+      "28_paws-co-grooming-website-real-estate-loc.png"
+    ],
+    "warnings": [],
+    "screenId": "3d4e0df3fe294a0fa29434c8b677731d",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�i\\��,)"
+  },
+  {
+    "index": 29,
+    "name": "29_salonflow-scheduler-webapp-real-estate-l",
+    "prompt": "SalonFlow Scheduler — Webapp, Real Estate & Local Services, booking: Scheduling app. Client signup and verification, profile. Calendar with stylist filters. Appointment details, reschedule/cancel. Clients see history and saved cards; stylists see daily load. Empty/loading states. Error handling for bookings/payments. Reminders, profile edits, stylist admin, utilization/no-show reports.",
+    "status": "failed",
+    "seconds": 139,
+    "files": [
+      "29_salonflow-scheduler-webapp-real-estate-l.png"
+    ],
+    "warnings": [],
+    "screenId": "db7cad83b5564726b8b8da109b2b4d21",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�iejx)"
+  },
+  {
+    "index": 30,
+    "name": "30_neighborhood-tutor-hub-webapp-education-",
+    "prompt": "Neighborhood Tutor Hub — Webapp, Education & Training, apply: Two-sided tutoring portal. Student/parent signup with profile and subjects. Browse tutors with filters and availability; empty state when none match. Request session with confirmation/messages. Tutors manage bios, rates, calendar; approvals for new tutors. Loading indicators, error states, session ledger with receipts. Safety and dispute policy.",
+    "status": "failed",
+    "seconds": 181,
+    "files": [
+      "30_neighborhood-tutor-hub-webapp-education-.png"
+    ],
+    "warnings": [],
+    "screenId": "c1a9d6bc9ed14675a645d4a9a147175b",
+    "error": "HTML download is not HTML (starts with:  ��`�!�ia�iejx)"
+  }
+]

@@ -1,0 +1,73 @@
+SETUP CHECK  2026-12-13 17:43
+Root: D:\files\naveed\Masters\SE idk\Advance software eenginerring\assignment\assignment 3\v1
+
+=== 1. Folder structure ===
+[PASS] folder stitch
+[PASS] folder agent
+[PASS] folder data
+[PASS] folder outputs
+[PASS] folder outputs\default
+[PASS] folder outputs\wcag
+[PASS] folder outputs\wcag_fault
+[PASS] folder outputs\charts
+[PASS] folder outputs\diagrams
+[PASS] file .gitignore
+[PASS] file .env
+[PASS] file requirements.txt
+[PASS] file README.md
+[PASS] file stitch\test-sdk.ts
+[PASS] file stitch\package.json
+[PASS] test-sdk.ts is the rewritten version (env-var paths)
+
+=== 2. .env keys (values are never printed) ===
+[PASS] GOOGLE_API_KEY is set (53 characters)
+[PASS] STITCH_API_KEY is set (53 characters)
+       GEMINI_MODEL not set (will default to gemini-2.5-flash)
+
+=== 3. Node.js and stitch packages ===
+[PASS] Node v24.11.0 (18+ required)
+[PASS] npm 11.6.1
+[PASS] npm package dotenv
+[PASS] npm package xlsx
+[PASS] npm package jszip
+[PASS] npm package @google/stitch-sdk
+[PASS] npm package tsx
+[PASS] tsx runs: tsx v4.23.16
+
+=== 4. Python and virtual environment ===
+[PASS] venv python found
+[PASS] virtual environment is active in this window
+[PASS] Python 3.13.7 (3.10+ required)
+
+=== 5. Python packages ===
+[PASS] langgraph 1.3.3
+[PASS] langchain 1.6.0
+[PASS] langchain-core 1.9.4
+[PASS] langchain-google-genai 4.6.0
+[PASS] pandas 3.1.2
+[PASS] openpyxl 3.1.5
+[PASS] beautifulsoup4 4.15.0
+[PASS] matplotlib 3.11.2
+[PASS] python-dotenv 1.2.4
+[PASS] pillow 13.0.0
+
+=== 6. Excel prompt files (prompts read from column B) ===
+[PASS] default_prompts: 30 prompts (header skipped: False)
+       first prompt: VectorPilot AI — Website, Tech & SaaS, lead: Launch page for a CLI+das
+[FAIL] wcag_prompts: MISSING
+[FAIL] wcag_fault_prompts: MISSING
+
+=== 7. Existing generated outputs (needed for demos) ===
+[WARN] outputs\default : images=0 html=0 zip=0 report.json=False  (empty: copy your old exported images/html here)
+[WARN] outputs\wcag : images=0 html=0 zip=0 report.json=False  (empty: copy your old exported images/html here)
+[WARN] outputs\wcag_fault : images=0 html=0 zip=0 report.json=False  (empty: copy your old exported images/html here)
+
+=== 8. Git (needed later for GitHub) ===
+[PASS] git version 2.52.0.windows.1
+
+=== 9. Live Gemini call (uses one tiny free request) ===
+[FAIL] Gemini call failed (model gemini-2.5-flash): Error calling model 'gemini-2.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use
+
+======================================
+SUMMARY: PASS=41  WARN=3  FAIL=3
+======================================
